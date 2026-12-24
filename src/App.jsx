@@ -12,6 +12,7 @@ import Sponsors from "../src/pages/Sponsors";
 import WorkWithApps from "../src/pages/WorkWithApps"
 import Clients from "../src/pages/Clients"
 import Why from "../src/pages/Why"
+import Footer from "./Footer";
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
         <WorkWithApps/>
         <Clients/>
         <Why/>
+        <Footer />
 
       </section>
   );

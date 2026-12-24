@@ -6,7 +6,7 @@ const Footer = () => {
       <div className='w-full p-2 md:px-6'>
         <div className='w-full flex flex-col gap-8 md:flex-row md:gap-3'>
           <div className='flex  flex-col pl-2 md:pl-0  gap-2 md:w-1/5 w-full '>
-            <img className='w-42.5 md:h-10 md:size-50 object-contain' src="/Logo (1).png" alt="" />
+            <img className='w-42.5 md:h-10 md:size-50 object-contain' src="/logo.png" alt="" />
             <p className='text-white text-sm w-60'>whitepace was created for the new ways we live and work. We make a better workspace around the world</p>
           </div>
           <div className='flex flex-col pl-2 md:pl-0 md:w-1/5 '>
