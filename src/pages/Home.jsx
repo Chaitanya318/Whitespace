@@ -1,14 +1,10 @@
 import React from 'react'
-import Section1 from '../sections/Section1'
-import Section11 from '../sections/Section11'
+import RightImage from '../common/RightImage'
 
 const Home = () => {
   return (
-    <div>
-        <Section1 />
-        <Section11 />
-    </div>
+    <RightImage heading={"Get More Done with whitepace"} info={"Project management Software that enables your teams to collaborate, plan, analyze and manage everyday tasks"}/>
   )
 }
 
-export default Home
+export default Home;
