@@ -2,9 +2,9 @@ import React from 'react'
 
 const Section11 = () => {
   return (
-    <div className='w-full bg-blue-900 flex md:justify-center md:items-center '>
-        <div className='flex flex-col md:text-center py-6'>
-          <h1 className='text-white w-50 font-bold text-2xl md:text-3xl md:w-2xs px-2 md:px-0 mt-2'>Try Whitepace today</h1>
+    <div className='w-full bg-blue-900 flex md:justify-center md:items-start'>
+        <div className=' flex flex-col md:text-center py-6 md:mt-16'>
+          <h1 className='text-white w-60 font-bold text-3xl md:text-5xl md:w-2xl px-2 md:px-0 mt-2'>Try Whitepace <br /> today</h1>
           <p className='text-white text-sm px-2 md:text-lg md:px-0 mt-2'>Get started for free. <br /> Add your whole team as your need grow.</p>
           {/* add button */}
 
