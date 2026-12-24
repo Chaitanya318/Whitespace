@@ -1,7 +1,7 @@
 import React from 'react'
 import Navbar from './components/Navbar'
-import Section1 from './sections/Section1'
 import Home from './pages/Home'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
