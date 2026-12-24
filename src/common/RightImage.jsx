@@ -5,7 +5,7 @@ const RightImage = ({ heading, info, buttonText }) => {
   return (
     <div className="flex items-center">
       <div className="w-1/2">
-        <h3>{heading}</h3>
+        <h1>{heading}</h1>
         <p>{info}</p>
         <Button text={buttonText} />
       </div>
