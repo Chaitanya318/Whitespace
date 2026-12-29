@@ -2,8 +2,8 @@ import React from 'react'
 
 const YourData = () => {
   return (
-    <div>
-      YourData
+    <div className='w-full h-screen bg-white'>
+      
     </div>
   )
 }
