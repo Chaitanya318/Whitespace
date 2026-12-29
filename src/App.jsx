@@ -6,7 +6,7 @@ import Management from "../src/pages/Management";
 import Extension from "../src/pages/Extension";
 import Customise from "../src/pages/Customise";
 import Plan from "../src/pages/Plan";
-import YourWork from "../src/pages/Customise";
+import YourWork from "../src/pages/YourWork";
 import YourData from "../src/pages/YourData";
 import Sponsors from "../src/pages/Sponsors";
 import WorkWithApps from "../src/pages/WorkWithApps"
